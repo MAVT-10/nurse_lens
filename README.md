@@ -36,7 +36,7 @@ This makes it less of a generic machine learning demo and more of a **clinical r
 
 # Why I Built This
 
-As someone with a nursing background and an interest in healthcare technology, I wanted to create a project that felt closer to actual clinical reality.
+As a registered nurse with an interest in healthcare technology, I wanted to create a project that felt closer to actual clinical reality.
 
 In real settings, especially busy wards or high-pressure environments, patient deterioration can involve:
 
